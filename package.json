@@ -1,12 +1,19 @@
 {
   "name": "trading-ai-pro",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "TradingAI Pro - Realtime paper-trading system with live market simulation, indicators, strategies, backtesting and a streaming dashboard.",
   "scripts": {
     "dev": "vite",
+    "server": "node server/index.js",
+    "dev:all": "node scripts/dev.js",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
   },
   "devDependencies": {
     "vite": "^5.0.0"
